@@ -35,7 +35,7 @@
         "react-icons": "^5.7.0",
         "rrule": "^2.8.1",
         "suncalc2": "^1.8.1",
-        "vite": "^8.3.5"
+        "vite": "^8.3.8"
     },
     "scripts": {
         "start": "vite --host",
