@@ -20,7 +20,7 @@
         "@mui/material": "^9.5.0",
         "@mui/system": "^9.5.0",
         "@mui/x-date-pickers": "^9.16.0",
-        "@sentry/browser": "^11.10.0",
+        "@sentry/browser": "^11.17.0",
         "@vitejs/plugin-react": "^6.1.2",
         "dayjs": "^1.11.23",
         "moment": "^2.31.0",
