@@ -17,7 +17,7 @@
         "@iobroker/type-detector": "^6.2.0",
         "@material-icons/svg": "^1.0.33",
         "@mui/icons-material": "^9.5.0",
-        "@mui/material": "^9.5.0",
+        "@mui/material": "^9.6.0",
         "@mui/system": "^9.5.0",
         "@mui/x-date-pickers": "^9.16.0",
         "@sentry/browser": "^11.10.0",
