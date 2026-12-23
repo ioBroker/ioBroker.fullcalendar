@@ -43,7 +43,7 @@
     "@iobroker/web-components": "^0.8.1",
     "@types/node": "^22.20.8",
     "colorette": "^2.0.20",
-    "puppeteer": "^25.19.0",
+    "puppeteer": "^26.2.0",
     "typescript": "~6.0.3"
   },
   "bugs": {
