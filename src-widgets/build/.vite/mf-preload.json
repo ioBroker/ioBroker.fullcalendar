@@ -1,0 +1,21 @@
+{
+  "hostInit": [
+    "assets/FullCalendar-DQzN7wH9.js",
+    "assets/hostInit-C5lR-Zwr.js",
+    "assets/index-BonPLR5H.js",
+    "assets/translations-DjzlNt3d.js",
+    "customWidgets.js",
+    "assets/_virtual_mf-localSharedImportMap___mfe_internal__fullcalendar__mf_owner__1-BcCngjnb.js",
+    "assets/rolldown-runtime-9C0vUP4u.js",
+    "assets/_virtual_mf___mfe_internal__fullcalendar__mf_owner__188208763212322__loadShare__shared-D_rWJeyV.js",
+    "assets/emotion-use-insertion-effect-with-fallbacks.browser.esm-MhEwgWbJ.js",
+    "assets/useMediaQuery-CN5aTeGL.js",
+    "assets/useMediaQuery-DVRIP7u5.js",
+    "assets/helpers-Bds0dtuo.js",
+    "assets/vite-preload-helper-R788qrqa.js",
+    "assets/dist-BwgFDWnJ.js",
+    "assets/utils-j2F5NlOi.js"
+  ],
+  "remoteEntries": [],
+  "remoteManifests": []
+}

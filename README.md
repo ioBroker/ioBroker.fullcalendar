@@ -140,7 +140,7 @@ Errors come back as `{error}`, an unknown command answers with the list of the c
 	### **WORK IN PROGRESS**
 -->
 ## Changelog
-### **WORK IN PROGRESS**
+### 3.7.1 (2026-12-23)
 * (@GermanBluefox) Updated packages
 * (@GermanBluefox) admin 7.6.20 or newer is required
 
@@ -159,9 +159,6 @@ Errors come back as `{error}`, an unknown command answers with the list of the c
 * (@GermanBluefox) vis-2 widget and web component: in a narrow month view the events are dots, so a daily event no longer looks like a bar over the whole week
 * (@GermanBluefox) vis-2 widget and web component: new option "Only the names of the events" hides the values and the duration ("Watering" instead of "Watering → ON → 20 min. → OFF"); the widget translates ON/OFF, and a repeated double event shows its end
 * (@GermanBluefox) Added the message `addCalendar` to create a calendar
-
-### 3.4.1 (2026-11-09)
-* (bluefox) Web component: the time of an event always has minutes, so a full hour no longer looks different from "19:45", and a long title ends with "..." instead of being cut off
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
