@@ -140,6 +140,10 @@ Errors come back as `{error}`, an unknown command answers with the list of the c
 	### **WORK IN PROGRESS**
 -->
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Updated packages
+* (@GermanBluefox) admin 7.6.20 or newer is required
+
 ### 3.7.0 (2026-11-23)
 * (@GermanBluefox) Added the standard commands of the shared catalog: calendar.addEvent, calendar.updateEvent, calendar.deleteEvent, calendar.getEvents, calendar.getCalendars (marked with `standard` in the answer of `help`)
 

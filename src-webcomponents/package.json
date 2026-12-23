@@ -14,9 +14,9 @@
         "@fullcalendar/interaction": "^6.1.22",
         "@fullcalendar/list": "^6.1.22",
         "@fullcalendar/timegrid": "^6.1.22",
-        "@iobroker/types": "^7.2.5",
-        "@iobroker/web-components": "^0.6.0",
-        "@types/node": "^22.20.5",
-        "vite": "^8.3.7"
+        "@iobroker/types": "^8.0.2",
+        "@iobroker/web-components": "^0.8.1",
+        "@types/node": "^22.20.8",
+        "vite": "^8.4.5"
     }
 }

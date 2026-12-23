@@ -3,6 +3,19 @@
     "name": "fullcalendar",
     "version": "3.7.0",
     "news": {
+      "NEXT": {
+        "en": "Updated packages\nadmin 7.6.20 or newer is required",
+        "de": "Pakete aktualisiert\nadmin 7.6.20 oder neuer ist erforderlich",
+        "ru": "Обновлены пакеты\nТребуется admin 7.6.20 или новее",
+        "pt": "Pacotes atualizados\nÉ necessário o admin 7.6.20 ou mais recente",
+        "nl": "Pakketten bijgewerkt\nadmin 7.6.20 of nieuwer is vereist",
+        "fr": "Paquets mis à jour\nadmin 7.6.20 ou plus récent est requis",
+        "it": "Pacchetti aggiornati\nÈ richiesto admin 7.6.20 o più recente",
+        "es": "Paquetes actualizados\nSe requiere admin 7.6.20 o posterior",
+        "pl": "Zaktualizowano pakiety\nWymagany jest admin 7.6.20 lub nowszy",
+        "uk": "Оновлено пакети\nПотрібен admin 7.6.20 або новіший",
+        "zh-cn": "更新了软件包\n需要 admin 7.6.20 或更高版本"
+      },
       "3.7.0": {
         "en": "Added the standard commands of the shared catalog: calendar.addEvent, calendar.updateEvent, calendar.deleteEvent, calendar.getEvents, calendar.getCalendars (marked with `standard` in the answer of `help`)",
         "de": "Standardbefehle des gemeinsamen Katalogs hinzugefügt: Calendar.addEvent, Calendar.UpdateEvent, Calendar.DeleteEvent, Calendar.GetCalendars (in der Antwort von `help` mit `Standard` markiert)",
@@ -168,7 +181,7 @@
     ],
     "globalDependencies": [
       {
-        "admin": ">=7.6.17"
+        "admin": ">=7.6.20"
       }
     ],
     "nogit": true,
