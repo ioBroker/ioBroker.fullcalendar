@@ -38,7 +38,7 @@
     "@iobroker/build-tools": "^4.0.0",
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/legacy-testing": "^4.0.2",
-    "@iobroker/types": "^7.2.5",
+    "@iobroker/types": "^8.0.2",
     "@iobroker/vis-2-widgets-testing": "^2.0.1",
     "@iobroker/web-components": "^0.8.1",
     "@types/node": "^22.20.8",
