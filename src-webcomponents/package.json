@@ -17,6 +17,6 @@
         "@iobroker/types": "^8.0.2",
         "@iobroker/web-components": "^0.8.1",
         "@types/node": "^22.20.8",
-        "vite": "^8.4.5"
+        "vite": "^8.4.6"
     }
 }
