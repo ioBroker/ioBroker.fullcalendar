@@ -44,7 +44,7 @@
     "@types/node": "^22.20.8",
     "colorette": "^2.0.20",
     "puppeteer": "^25.19.0",
-    "typescript": "~6.0.3"
+    "typescript": "~7.1.2"
   },
   "bugs": {
     "url": "https://github.com/ioBroker/ioBroker.fullcalendar/issues"
